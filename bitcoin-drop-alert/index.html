@@ -89,6 +89,13 @@ header{border-bottom:1px solid rgba(255,255,255,.06)}
 .btn{display:inline-block;background:linear-gradient(135deg,#7c3aed,#0891b2);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
 .btn.sm{padding:8px 14px;font-size:.9rem;border-radius:10px}
 .lang{color:#94a3b8;text-decoration:none;font-size:.9rem;margin-right:12px}
+.right{display:flex;align-items:center;white-space:nowrap}
+.menu{border-top:1px solid rgba(255,255,255,.04)}
+.menu .bar{justify-content:flex-start;gap:6px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:10px;font-size:.92rem}
+.menu a{color:#94a3b8;text-decoration:none}
+.menu a:hover{color:#fff}
+.menu .cur{color:#fff;font-weight:600;border-bottom:2px solid var(--purple);padding-bottom:2px}
+a[aria-current=page]{pointer-events:none;cursor:default}
 main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
 h1{color:#fff;font-size:2.1rem;line-height:1.25;margin:.2em 0 .5em}
 h2{color:#f1f5f9;font-size:1.35rem;margin-top:2.2em}
@@ -113,8 +120,9 @@ footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
 <body>
 <header><div class="bar">
   <a class="logo gt" href="/">CoinImpulse</a>
-  <div><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dguide-btc-drop" rel="noopener">Get the app</a></div>
-</div></header>
+  <div class="right"><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dguide-btc-drop" rel="noopener">Get the app</a></div>
+</div>
+<nav class="menu" aria-label="Main"><div class="bar"><a href="/">Home</a><span class="cur" aria-current="page">Bitcoin drop alert</span><a href="/crypto-percentage-alert/">% price alerts</a><a href="/buy-the-dip-alerts/">Buy-the-dip alerts</a></div></nav></header>
 <main>
 <h1>How to get notified when Bitcoin drops 5%</h1>
 
