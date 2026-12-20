@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020617" />
+  <title>Powiadomienie o spadku ceny Bitcoina o 5% na telefonie | CoinImpulse</title>
+  <meta name="description" content="Jak ustawić na Androidzie powiadomienie, gdy Bitcoin spadnie o 5% (lub dowolny procent) od wybranej ceny. Krok po kroku, bez konta na giełdzie." />
+  <link rel="canonical" href="https://coinimpulse.org/pl/powiadomienie-spadek-ceny-bitcoina/" />
+  <link rel="alternate" hreflang="pl" href="https://coinimpulse.org/pl/powiadomienie-spadek-ceny-bitcoina/" />
+  <link rel="alternate" hreflang="en" href="https://coinimpulse.org/bitcoin-drop-alert/" />
+  <link rel="alternate" hreflang="x-default" href="https://coinimpulse.org/bitcoin-drop-alert/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CoinImpulse" />
+  <meta property="og:title" content="Powiadomienie o spadku ceny Bitcoina o 5% na telefonie | CoinImpulse" />
+  <meta property="og:description" content="Jak ustawić na Androidzie powiadomienie, gdy Bitcoin spadnie o 5% (lub dowolny procent) od wybranej ceny. Krok po kroku, bez konta na giełdzie." />
+  <meta property="og:url" content="https://coinimpulse.org/pl/powiadomienie-spadek-ceny-bitcoina/" />
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w1200-h630-rw" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Jak dostać powiadomienie, gdy Bitcoin spadnie o 5%",
+  "description": "Jak ustawić na Androidzie powiadomienie, gdy Bitcoin spadnie o 5% (lub dowolny procent) od wybranej ceny. Krok po kroku, bez konta na giełdzie.",
+  "inLanguage": "pl",
+  "mainEntityOfPage": "https://coinimpulse.org/pl/powiadomienie-spadek-ceny-bitcoina/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": {
+    "@type": "Organization",
+    "name": "BSoftvare"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BSoftvare"
+  },
+  "image": "https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w1200-h630-rw"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy alert działa, gdy aplikacja jest zamknięta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. CoinImpulse sprawdza ceny w tle. W trybie Eco robi to w cyklach systemu Android, w trybie Live w wybranym interwale (z PRO nawet co minutę). Niektórzy producenci telefonów ograniczają aplikacje w tle, dlatego warto zezwolić CoinImpulse na pracę w tle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę dostać alert przy wzroście?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Każdy alert ma kierunek: w górę albo w dół. Jeśli chcesz wiedzieć o obu, utwórz dwa alerty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy potrzebuję konta na Binance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Aplikacja odczytuje publiczne ceny rynkowe i nie łączy się z żadnym kontem."
+      }
+    }
+  ]
+}
+</script>
+  <style>
+:root{--purple:#a855f7;--cyan:#22d3ee;--bg:#020617}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#cbd5e1;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.7}
+a{color:#c4b5fd}
+header,footer{border-color:rgba(255,255,255,.06)}
+header{border-bottom:1px solid rgba(255,255,255,.06)}
+.bar{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:800;text-decoration:none;font-size:1.1rem}
+.gt{background:linear-gradient(135deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.btn{display:inline-block;background:linear-gradient(135deg,#7c3aed,#0891b2);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
+.btn.sm{padding:8px 14px;font-size:.9rem;border-radius:10px}
+.lang{color:#94a3b8;text-decoration:none;font-size:.9rem;margin-right:12px}
+main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+h1{color:#fff;font-size:2.1rem;line-height:1.25;margin:.2em 0 .5em}
+h2{color:#f1f5f9;font-size:1.35rem;margin-top:2.2em}
+h3{color:#e2e8f0;font-size:1.1rem;margin-top:1.6em}
+.lead{font-size:1.15rem;color:#e2e8f0}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px 22px;margin:24px 0}
+.card.accent{background:linear-gradient(145deg,rgba(168,85,247,.10),rgba(34,211,238,.05));border-color:rgba(168,85,247,.25)}
+.ex{font-family:ui-monospace,Menlo,monospace;color:#e9d5ff}
+.shot{display:block;margin:28px auto;max-width:260px;width:70%;border-radius:22px;border:1px solid rgba(255,255,255,.1)}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:16px 0}
+th,td{border:1px solid rgba(255,255,255,.1);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:#f1f5f9;background:rgba(255,255,255,.04)}
+.cta{text-align:center;margin:40px 0 10px}
+.cta p{color:#94a3b8;font-size:.9rem;margin-top:10px}
+.small{color:#64748b;font-size:.85rem}
+.related a{display:block;margin:6px 0}
+footer{border-top:1px solid rgba(255,255,255,.06)}
+footer .bar{flex-wrap:wrap;justify-content:center;font-size:.85rem;color:#64748b}
+footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo gt" href="/pl/">CoinImpulse</a>
+  <div><a class="lang" href="/bitcoin-drop-alert/" hreflang="en">English</a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dpl-guide-btc-drop" rel="noopener">Pobierz</a></div>
+</div></header>
+<main>
+<h1>Jak dostać powiadomienie, gdy Bitcoin spadnie o 5%</h1>
+
+<p class="lead">Zwykłe alerty cenowe wymagają wpisania konkretnej kwoty, np. „daj znać przy 85 000 USD”. Zwykle chodzi jednak o <strong>ruch</strong>: „powiadom mnie, jeśli Bitcoin spadnie o 5% od teraz” albo „od mojej ceny zakupu”. Oto jak ustawić dokładnie to na telefonie z Androidem.</p>
+
+<h2>Dlaczego procent jest lepszy od sztywnej ceny</h2>
+<p>Alert na sztywną cenę trzeba poprawiać przy każdym ruchu rynku. Jeśli ustawisz go na 85 000, a Bitcoin wzrośnie do 100 000, alert jest już 15% dalej i nic nie mówi. Alert procentowy jest powiązany z <em>ceną bazową</em>, którą wybierasz, więc zawsze znaczy to samo: „spadek o 5% od tego miejsca”.</p>
+<div class="card"><span class="ex">Cena bazowa 92 400 &nbsp;→&nbsp; −5% &nbsp;→&nbsp; alert przy 87 780</span></div>
+
+<h2>Ustawienie w mniej niż minutę</h2>
+<ol>
+  <li><strong>Zainstaluj CoinImpulse</strong> z Google Play. Bez rejestracji.</li>
+  <li>Utwórz <strong>nowy alert</strong> i wybierz parę, np. <strong>BTC/USDT</strong>. Dostępnych jest ponad 1000 par z Binance.</li>
+  <li><strong>Wybierz cenę bazową</strong>: aktualną albo wpisz własną cenę zakupu.</li>
+  <li><strong>Ustaw próg</strong> 5% i kierunek <strong>w dół</strong>.</li>
+  <li>Zapisz i zamknij aplikację. Powiadomienie przyjdzie, gdy ruch nastąpi.</li>
+</ol>
+<img class="shot" src="https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w528-h1145-rw" alt="Ekran alertów CoinImpulse" loading="lazy" width="264" height="572" />
+
+<h2>Auto-reset: alert działa dalej po pierwszym spadku</h2>
+<p>Po wyzwoleniu alertu CoinImpulse może przyjąć nową cenę jako kolejną bazę i liczyć dalej. Przy progu 5% oznacza to jedno powiadomienie na każdy kolejny krok −5%, bez edytowania czegokolwiek.</p>
+
+<h2>Jaki próg wybrać</h2>
+<table>
+<tr><th>Próg</th><th>Do czego się nadaje</th></tr>
+<tr><td>2–3%</td><td>Krótkoterminowy trading. W zmienne dni alertów będzie dużo.</td></tr>
+<tr><td>5%</td><td>Popularny poziom „dzieje się coś istotnego” dla Bitcoina.</td></tr>
+<tr><td>10% i więcej</td><td>Dla długoterminowych inwestorów, którzy chcą wiedzieć tylko o dużych ruchach.</td></tr>
+</table>
+<p>Mniejsze kryptowaluty są bardziej zmienne niż Bitcoin, więc ten sam procent zadziała na nich częściej.</p>
+
+<div class="cta">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dpl-guide-btc-drop" rel="noopener">Pobierz CoinImpulse z Google Play</a>
+  <p>Za darmo na Androida 8.0+. Bez konta i bez kluczy API giełdy.</p>
+</div>
+<h2>Najczęstsze pytania</h2>
+<h3>Czy alert działa, gdy aplikacja jest zamknięta?</h3>
+<p>Tak. CoinImpulse sprawdza ceny w tle. W trybie Eco robi to w cyklach systemu Android, w trybie Live w wybranym interwale (z PRO nawet co minutę). Niektórzy producenci telefonów ograniczają aplikacje w tle, dlatego warto zezwolić CoinImpulse na pracę w tle.</p>
+<h3>Czy mogę dostać alert przy wzroście?</h3>
+<p>Tak. Każdy alert ma kierunek: w górę albo w dół. Jeśli chcesz wiedzieć o obu, utwórz dwa alerty.</p>
+<h3>Czy potrzebuję konta na Binance?</h3>
+<p>Nie. Aplikacja odczytuje publiczne ceny rynkowe i nie łączy się z żadnym kontem.</p>
+<div class="card related"><strong>Zobacz też</strong><a href="/pl/alerty-kryptowalut-android/">Alerty kryptowalut na Androida: procent zamiast sztywnej ceny</a><a href="/pl/">CoinImpulse: wszystkie funkcje</a></div>
+<p class="small">CoinImpulse to narzędzie informacyjne do śledzenia cen, a nie porada finansowa. Aplikacja nie wykonuje transakcji. Android może opóźniać pracę w tle na niektórych urządzeniach. Ceny z publicznego API Binance.</p>
+</main>
+<footer><div class="bar"><a href="/pl/">Start</a><a href="/pl/powiadomienie-spadek-ceny-bitcoina/">Alert spadku BTC</a><a href="/pl/alerty-kryptowalut-android/">Alerty kryptowalut</a><a href="/">English</a><a href="https://sites.google.com/view/coinimpulse-privacy-policy/polityka-prywatnosci">Prywatność</a><a href="https://sites.google.com/view/coinimpulse-privacy-policy/regulamin">Regulamin</a><span>&copy; 2026 BSoftvare</span></div></footer>
+</body>
+</html>
