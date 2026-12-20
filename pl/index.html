@@ -83,6 +83,13 @@ header{border-bottom:1px solid rgba(255,255,255,.06)}
 .btn{display:inline-block;background:linear-gradient(135deg,#7c3aed,#0891b2);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
 .btn.sm{padding:8px 14px;font-size:.9rem;border-radius:10px}
 .lang{color:#94a3b8;text-decoration:none;font-size:.9rem;margin-right:12px}
+.right{display:flex;align-items:center;white-space:nowrap}
+.menu{border-top:1px solid rgba(255,255,255,.04)}
+.menu .bar{justify-content:flex-start;gap:6px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:10px;font-size:.92rem}
+.menu a{color:#94a3b8;text-decoration:none}
+.menu a:hover{color:#fff}
+.menu .cur{color:#fff;font-weight:600;border-bottom:2px solid var(--purple);padding-bottom:2px}
+a[aria-current=page]{pointer-events:none;cursor:default}
 main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
 h1{color:#fff;font-size:2.1rem;line-height:1.25;margin:.2em 0 .5em}
 h2{color:#f1f5f9;font-size:1.35rem;margin-top:2.2em}
@@ -106,9 +113,10 @@ footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
 </head>
 <body>
 <header><div class="bar">
-  <a class="logo gt" href="/pl/">CoinImpulse</a>
-  <div><a class="lang" href="/" hreflang="en">English</a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dpl-home" rel="noopener">Pobierz</a></div>
-</div></header>
+  <a class="logo gt" href="/pl/" aria-current="page">CoinImpulse</a>
+  <div class="right"><a class="lang" href="/" hreflang="en">English</a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dpl-home" rel="noopener">Pobierz</a></div>
+</div>
+<nav class="menu" aria-label="Menu"><div class="bar"><span class="cur" aria-current="page">Start</span><a href="/pl/powiadomienie-spadek-ceny-bitcoina/">Alert spadku BTC</a><a href="/pl/alerty-kryptowalut-android/">Alerty kryptowalut</a></div></nav></header>
 <main>
 <h1>Przestań patrzeć na wykresy. CoinImpulse da znać, gdy kurs się ruszy.</h1>
 
