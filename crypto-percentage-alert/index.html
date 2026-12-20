@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020617" />
+  <title>Crypto Price Alerts by Percentage Change From Your Price | CoinImpulse</title>
+  <meta name="description" content="Set crypto alerts that trigger on a % move from your own reference price, not the 24h change. Works for Bitcoin, Ethereum and 1000+ Binance pairs on Android." />
+  <link rel="canonical" href="https://coinimpulse.org/crypto-percentage-alert/" />
+  
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CoinImpulse" />
+  <meta property="og:title" content="Crypto Price Alerts by Percentage Change From Your Price | CoinImpulse" />
+  <meta property="og:description" content="Set crypto alerts that trigger on a % move from your own reference price, not the 24h change. Works for Bitcoin, Ethereum and 1000+ Binance pairs on Android." />
+  <meta property="og:url" content="https://coinimpulse.org/crypto-percentage-alert/" />
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w1200-h630-rw" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Crypto alerts by percentage change, from your own price",
+  "description": "Set crypto alerts that trigger on a % move from your own reference price, not the 24h change. Works for Bitcoin, Ethereum and 1000+ Binance pairs on Android.",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://coinimpulse.org/crypto-percentage-alert/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": {
+    "@type": "Organization",
+    "name": "BSoftvare"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BSoftvare"
+  },
+  "image": "https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w1200-h630-rw"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a 24h change alert and a percentage alert from my price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 24h change alert compares the price with the price 24 hours ago, so the reference keeps sliding. A CoinImpulse alert compares it with a base price you choose, such as your entry, so it measures your own gain or loss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which coins are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any of the 1000+ trading pairs listed on Binance, including BTC, ETH, SOL, XRP and smaller altcoins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can one alert track a whole trend?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with auto-reset. After an alert fires, the new price becomes the base and the alert keeps counting from there."
+      }
+    }
+  ]
+}
+</script>
+  <style>
+:root{--purple:#a855f7;--cyan:#22d3ee;--bg:#020617}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#cbd5e1;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.7}
+a{color:#c4b5fd}
+header,footer{border-color:rgba(255,255,255,.06)}
+header{border-bottom:1px solid rgba(255,255,255,.06)}
+.bar{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:800;text-decoration:none;font-size:1.1rem}
+.gt{background:linear-gradient(135deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.btn{display:inline-block;background:linear-gradient(135deg,#7c3aed,#0891b2);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
+.btn.sm{padding:8px 14px;font-size:.9rem;border-radius:10px}
+.lang{color:#94a3b8;text-decoration:none;font-size:.9rem;margin-right:12px}
+main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+h1{color:#fff;font-size:2.1rem;line-height:1.25;margin:.2em 0 .5em}
+h2{color:#f1f5f9;font-size:1.35rem;margin-top:2.2em}
+h3{color:#e2e8f0;font-size:1.1rem;margin-top:1.6em}
+.lead{font-size:1.15rem;color:#e2e8f0}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px 22px;margin:24px 0}
+.card.accent{background:linear-gradient(145deg,rgba(168,85,247,.10),rgba(34,211,238,.05));border-color:rgba(168,85,247,.25)}
+.ex{font-family:ui-monospace,Menlo,monospace;color:#e9d5ff}
+.shot{display:block;margin:28px auto;max-width:260px;width:70%;border-radius:22px;border:1px solid rgba(255,255,255,.1)}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:16px 0}
+th,td{border:1px solid rgba(255,255,255,.1);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:#f1f5f9;background:rgba(255,255,255,.04)}
+.cta{text-align:center;margin:40px 0 10px}
+.cta p{color:#94a3b8;font-size:.9rem;margin-top:10px}
+.small{color:#64748b;font-size:.85rem}
+.related a{display:block;margin:6px 0}
+footer{border-top:1px solid rgba(255,255,255,.06)}
+footer .bar{flex-wrap:wrap;justify-content:center;font-size:.85rem;color:#64748b}
+footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo gt" href="/">CoinImpulse</a>
+  <div><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dguide-percentage" rel="noopener">Get the app</a></div>
+</div></header>
+<main>
+<h1>Crypto alerts by percentage change, from your own price</h1>
+
+<p class="lead">Exchanges and portfolio apps usually alert on a fixed price or on the 24-hour change. Neither answers the question traders actually ask: <strong>“how far has it moved from <em>my</em> price?”</strong> That is what CoinImpulse alerts measure.</p>
+
+<h2>Three kinds of price alerts, compared</h2>
+<table>
+<tr><th>Alert type</th><th>Reference</th><th>Problem</th></tr>
+<tr><td>Fixed price</td><td>A number you type</td><td>Needs rewriting every time the market moves</td></tr>
+<tr><td>24h change</td><td>Price 24 hours ago</td><td>The reference slides; says nothing about your entry</td></tr>
+<tr><td><strong>% from your base price</strong></td><td>Current price or your entry</td><td>None of the above: it always means “X% from my price”</td></tr>
+</table>
+
+<h2>Examples</h2>
+<div class="card accent">
+<p class="ex">“Notify me when BTC drops 5% from 92,400.”</p>
+<p class="ex">“Tell me when ETH climbs 3% from my entry.”</p>
+<p class="ex">“Ping me on every 10% step up in SOL.” <span class="small">(auto-reset)</span></p>
+</div>
+
+<h2>How CoinImpulse checks prices</h2>
+<ul>
+  <li><strong>Eco mode</strong>: checks run inside Android's system cycles to save battery. Good for larger thresholds.</li>
+  <li><strong>Live mode</strong>: checks run at your chosen interval with a persistent notification. With PRO the interval can be as short as 1 minute.</li>
+  <li>Prices come from the public Binance API. No account, login or API key is needed.</li>
+</ul>
+<img class="shot" src="https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w528-h1145-rw" alt="CoinImpulse alerts screen" loading="lazy" width="264" height="572" />
+
+<h2>Who it is for</h2>
+<ul>
+  <li><strong>DCA and buy-the-dip</strong>: an alert on every −5% step.</li>
+  <li><strong>Taking profit</strong>: an alert on every +10% step.</li>
+  <li><strong>Swing and grid traders</strong> who think in percentage levels.</li>
+  <li><strong>HODLers</strong> who only want to know when something big happens.</li>
+</ul>
+
+<h2>Free vs PRO</h2>
+<table>
+<tr><th></th><th>Free</th><th>PRO</th></tr>
+<tr><td>Active alerts</td><td>2</td><td>Unlimited</td></tr>
+<tr><td>Live mode interval</td><td>Every 15 minutes or longer</td><td>As short as 1 minute</td></tr>
+<tr><td>Ads</td><td>Yes</td><td>No</td></tr>
+</table>
+
+<div class="cta">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dguide-percentage" rel="noopener">Get CoinImpulse on Google Play</a>
+  <p>Free for Android 8.0+. No account, no exchange keys.</p>
+</div>
+<h2>FAQ</h2>
+<h3>What is the difference between a 24h change alert and a percentage alert from my price?</h3>
+<p>A 24h change alert compares the price with the price 24 hours ago, so the reference keeps sliding. A CoinImpulse alert compares it with a base price you choose, such as your entry, so it measures your own gain or loss.</p>
+<h3>Which coins are supported?</h3>
+<p>Any of the 1000+ trading pairs listed on Binance, including BTC, ETH, SOL, XRP and smaller altcoins.</p>
+<h3>Can one alert track a whole trend?</h3>
+<p>Yes, with auto-reset. After an alert fires, the new price becomes the base and the alert keeps counting from there.</p>
+<div class="card related"><strong>Related guides</strong><a href="/bitcoin-drop-alert/">How to get notified when Bitcoin drops 5%</a><a href="/buy-the-dip-alerts/">Buy-the-dip alerts for DCA</a></div>
+<p class="small">CoinImpulse is an informational price-tracking tool, not financial advice. It does not execute trades. Android may delay background work on some devices. Prices from the public Binance API.</p>
+</main>
+<footer><div class="bar"><a href="/">Home</a><a href="/bitcoin-drop-alert/">Bitcoin drop alerts</a><a href="/crypto-percentage-alert/">Percentage alerts</a><a href="/buy-the-dip-alerts/">Buy-the-dip alerts</a><a href="/pl/">Polski</a><a href="https://sites.google.com/view/coinimpulse-privacy-policy/home">Privacy</a><a href="https://sites.google.com/view/termsconditionscoinimpulse/home">Terms</a><span>&copy; 2026 BSoftvare</span></div></footer>
+</body>
+</html>
