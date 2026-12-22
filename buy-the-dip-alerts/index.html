@@ -62,7 +62,7 @@
       "name": "Can I use different steps for different coins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Every alert has its own pair, base price, threshold and direction."
+        "text": "Yes. Every alert has its own pair, threshold and direction. Alerts on the same pair share one base price."
       }
     }
   ]
@@ -121,7 +121,7 @@ footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
 <p class="lead">Many people who invest regularly like to add a little extra when the price falls. The hard part is noticing the dip without watching the chart all day. A percentage alert with <strong>auto-reset</strong> does the watching for you.</p>
 
 <h2>How the step alert works</h2>
-<p>You set one alert: pair, base price, a threshold such as 5%, direction <strong>down</strong>, and auto-reset on. Each time the price falls 5% from the current base, you get a notification and the base moves to that new price.</p>
+<p>You set one alert: pair, a threshold such as 5% and direction <strong>down</strong>. The base is the price at the moment you save it. Each time the price falls 5% from the current base, you get a notification and the base moves to that new price.</p>
 <table>
 <tr><th>Step</th><th>Base price</th><th>Alert fires at</th></tr>
 <tr><td>1</td><td>92,400</td><td>87,780 (−5%)</td></tr>
@@ -134,8 +134,8 @@ footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
 <ol>
   <li>Install CoinImpulse and create a new alert.</li>
   <li>Pick the pair you accumulate, for example BTC/USDT or ETH/USDT.</li>
-  <li>Use the current price as the base, set 5% and direction <strong>down</strong>.</li>
-  <li>Turn on <strong>auto-reset</strong> and save.</li>
+  <li>Set 5% and direction <strong>down</strong>.</li>
+  <li>Save. The current price becomes the base, and auto-reset works on its own.</li>
 </ol>
 <img class="shot" src="https://play-lh.googleusercontent.com/VgUbSzxBPOOzMk-sO9QFgWQJYo_kJyofFzDmH2WuvGfBojkI92OtBT6E0dGOkSKWYPEbYwoMK211WKwBSzDWeZc=w528-h1145-rw" alt="CoinImpulse alerts screen" loading="lazy" width="264" height="572" />
 
@@ -158,7 +158,7 @@ footer a{color:#94a3b8;text-decoration:none;margin:0 8px}
 <h3>What happens if the price bounces back up?</h3>
 <p>With auto-reset, the base price moves to where the last alert fired. You can add a second alert in the up direction if you also want to hear about recoveries.</p>
 <h3>Can I use different steps for different coins?</h3>
-<p>Yes. Every alert has its own pair, base price, threshold and direction.</p>
+<p>Yes. Every alert has its own pair, threshold and direction. Alerts on the same pair share one base price.</p>
 <div class="card related"><strong>Related guides</strong><a href="/bitcoin-drop-alert/">How to get notified when Bitcoin drops 5%</a><a href="/crypto-percentage-alert/">Crypto alerts by percentage change</a></div>
 <p class="small">CoinImpulse is an informational price-tracking tool, not financial advice. It does not execute trades. Android may delay background work on some devices. Prices from the public Binance API.</p>
 </main>
