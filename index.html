@@ -122,6 +122,11 @@
     .btn-primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 10px 40px rgba(124,58,237,0.5); }
     .btn-primary:active { transform: scale(0.98); }
 
+    /* ---- Official Google Play badge ----
+       The image has its own transparent margin; the negative margin keeps the page spacing. */
+    .play-badge { display: inline-block; margin-block: -18px; transition: transform .2s; }
+    .play-badge:hover { transform: translateY(-2px); }
+
     /* ---- Screenshot frame ---- */
     .screen-frame {
       border-radius: 12px;
@@ -240,11 +245,8 @@
        target="_blank" rel="noopener noreferrer"
        class="btn-primary inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-white"
        aria-label="Get CoinImpulse on Google Play">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M3.18 23.76a2 2 0 0 1-.68-1.54V1.78A2 2 0 0 1 3.18.24L14.37 12 3.18 23.76z"/>
-        <path d="M18.08 16.08 5.53 23.3l8.84-8.84 3.71 1.62z"/>
-        <path d="M21.1 13.6a1.83 1.83 0 0 1 0 2.8l-3.02 1.68-4.12-4.08 4.12-4.08 3.02 1.68z"/>
-        <path d="M5.53.7l12.55 7.22-3.71 1.62L5.53.7z"/>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>
       </svg>
       <span class="hidden sm:inline">Download Free</span>
       <span class="sm:hidden">Get App</span>
@@ -301,15 +303,9 @@
         <div class="flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-3 mb-10">
           <a href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dwebsite"
              target="_blank" rel="noopener noreferrer"
-             class="btn-primary inline-flex items-center gap-3 px-7 py-4 rounded-2xl text-white font-bold text-lg w-full sm:w-auto justify-center"
-             aria-label="Download CoinImpulse on Google Play">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M3.18 23.76a2 2 0 0 1-.68-1.54V1.78A2 2 0 0 1 3.18.24L14.37 12 3.18 23.76z"/>
-              <path d="M18.08 16.08 5.53 23.3l8.84-8.84 3.71 1.62z"/>
-              <path d="M21.1 13.6a1.83 1.83 0 0 1 0 2.8l-3.02 1.68-4.12-4.08 4.12-4.08 3.02 1.68z"/>
-              <path d="M5.53.7l12.55 7.22-3.71 1.62L5.53.7z"/>
-            </svg>
-            Get it on Google Play
+             class="play-badge lg:-ml-5">
+            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+                 width="300" height="116" alt="Get it on Google Play" />
           </a>
 
         </div>
@@ -860,16 +856,9 @@
 
     <a href="https://play.google.com/store/apps/details?id=com.bk.coinimpulse&amp;referrer=utm_source%3Dcoinimpulse.org%26utm_medium%3Dwebsite"
        target="_blank" rel="noopener noreferrer"
-       class="btn-primary inline-flex items-center gap-3 px-9 py-5 rounded-2xl text-white font-black text-xl"
-       style="box-shadow:0 0 0 0 rgba(124,58,237,0), 0 20px 60px rgba(124,58,237,0.4)"
-       aria-label="Download CoinImpulse free on Google Play Store">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M3.18 23.76a2 2 0 0 1-.68-1.54V1.78A2 2 0 0 1 3.18.24L14.37 12 3.18 23.76z"/>
-        <path d="M18.08 16.08 5.53 23.3l8.84-8.84 3.71 1.62z"/>
-        <path d="M21.1 13.6a1.83 1.83 0 0 1 0 2.8l-3.02 1.68-4.12-4.08 4.12-4.08 3.02 1.68z"/>
-        <path d="M5.53.7l12.55 7.22-3.71 1.62L5.53.7z"/>
-      </svg>
-      Get it on Google Play
+       class="play-badge">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+           width="340" height="132" alt="Get it on Google Play" />
     </a>
 
     <p class="mt-5 text-slate-600 text-sm">
